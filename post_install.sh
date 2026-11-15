@@ -126,6 +126,8 @@ gui_apps_installation ()
     sudo pacman -S --noconfirm brave-bin
     sudo pacman -S --noconfirm google-chrome
     sudo pacman -S obs-studio obs-vkcapture-git v4l2loopback-dkms v4l2loopback-utils
+    sudo pacman -S --noconfirm discord
+    sudo pacman -S --noconfirm slack-desktop
     # paru -S --noconfirm beekeeper-studio-bin
     # echo -e "--ozone-platform-hint=auto\n--enable-features=UseOzonePlatform" > ~/.config/bks-flags.conf
     # mkdir -p ~/.config/beekeeper-studio
